@@ -1,0 +1,33 @@
+# Exemplo generico de rig.yaml (versao 2), valido contra o schema de src-tauri/src/rig.rs.
+versao: 2
+ociosidade_min: 15
+equipes_por_rig: 3
+equipes_total: 6
+rigs:
+  - nome: comando
+    modo: acme
+    pods: [{ nome: principal, cadeiras: [{ nome: orquestradora, papel: orquestradora }] }]
+  - nome: backend
+    modo: acme
+    pods:
+      - nome: principal
+        cadeiras:
+          - { nome: dev-backend, papel: trabalhador, escreve: true, padrao: true,
+              descricao: "Escreve no sistema backend; lider do rig." }
+          - { nome: pesquisador-backend, papel: trabalhador,
+              descricao: "Le e investiga o backend; nao altera nada." }
+          - { nome: revisor-backend, papel: revisor,
+              descricao: "Le o diff das entregas e escreve o parecer de codigo." }
+          - { nome: qa-backend, papel: qa, teste: "ambiente de staging do backend",
+              env: { APP_ENV: staging },
+              descricao: "Testa o comportamento em staging; nao escreve." }
+  - nome: pessoal
+    modo: pessoal
+    pods:
+      - nome: principal
+        cadeiras:
+          - { nome: dev-pessoal, papel: trabalhador, escreve: true, padrao: true,
+              descricao: "Faz os pedidos pessoais." }
+          - { nome: pesquisador-pessoal, papel: trabalhador }
+          - { nome: revisor-pessoal, papel: revisor }
+          - { nome: qa-pessoal, papel: qa, teste: "local, no worktree da equipe" }

@@ -1,0 +1,1 @@
+- É uma reentrega: o card já passou por parecer antes e voltou corrigido. Olhe só o diff desde a entrega anterior (nota entrega #{entrega} no ver_card; o que mudou depois dela): a correção resolve o que foi apontado e não quebra o resto? O que já tinha sido conferido antes não precisa ser refeito.

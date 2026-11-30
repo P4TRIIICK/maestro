@@ -1,0 +1,1 @@
+Patrick (pedido explícito, vale para este trabalho): use a ferramenta Workflow, orquestração multiagente, sempre que o trabalho couber — investigação em paralelo, revisão em várias frentes ou a mesma checagem numa lista —, com um script escrito para este problema e nome próprio, até 10 agentes. Não use para tarefa de um passo nem só para contar.

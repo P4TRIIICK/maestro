@@ -1,0 +1,2 @@
+{quem} deu "não passa" no card #{card}{licao}: {parecer}
+O card voltou à frente da sua fila sem passar pelo Patrick. Corrija e entregue de novo com mover_card para 'revisao', com o papel (resumo, suposições e prova). A lição também entra no lessons.md da sua cadeira.

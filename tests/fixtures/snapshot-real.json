@@ -1,0 +1,813 @@
+{
+  "agora": 1794495600000,
+  "cards": [
+    {
+      "id": 1,
+      "pai_id": null,
+      "pessoal": 0,
+      "status": "aberto",
+      "tipo": "pedido",
+      "title": "Barragem de outliers"
+    },
+    {
+      "id": 2,
+      "pai_id": 1,
+      "pessoal": 0,
+      "status": "fazendo",
+      "tipo": "card",
+      "title": "card de Barragem de outliers"
+    },
+    {
+      "id": 3,
+      "pai_id": null,
+      "pessoal": 0,
+      "status": "aberto",
+      "tipo": "pedido",
+      "title": "Repontar tabela"
+    },
+    {
+      "id": 4,
+      "pai_id": 3,
+      "pessoal": 0,
+      "status": "a_fazer",
+      "tipo": "card",
+      "title": "card de Repontar tabela"
+    },
+    {
+      "id": 5,
+      "pai_id": null,
+      "pessoal": 0,
+      "status": "aberto",
+      "tipo": "pedido",
+      "title": "Frescor da tabela"
+    },
+    {
+      "id": 6,
+      "pai_id": 5,
+      "pessoal": 0,
+      "status": "a_fazer",
+      "tipo": "card",
+      "title": "card de Frescor da tabela"
+    },
+    {
+      "id": 7,
+      "pai_id": null,
+      "pessoal": 0,
+      "status": "aberto",
+      "tipo": "pedido",
+      "title": "Notebook despesa"
+    },
+    {
+      "id": 8,
+      "pai_id": 7,
+      "pessoal": 0,
+      "status": "a_fazer",
+      "tipo": "card",
+      "title": "card de Notebook despesa"
+    },
+    {
+      "id": 9,
+      "pai_id": null,
+      "pessoal": 0,
+      "status": "aberto",
+      "tipo": "pedido",
+      "title": "Scheduled query falhando"
+    },
+    {
+      "id": 10,
+      "pai_id": 9,
+      "pessoal": 0,
+      "status": "a_fazer",
+      "tipo": "card",
+      "title": "card de Scheduled query falhando"
+    },
+    {
+      "id": 11,
+      "pai_id": null,
+      "pessoal": 0,
+      "status": "aberto",
+      "tipo": "pedido",
+      "title": "Repo sem worktree"
+    },
+    {
+      "id": 12,
+      "pai_id": 11,
+      "pessoal": 0,
+      "status": "a_fazer",
+      "tipo": "card",
+      "title": "card de Repo sem worktree"
+    }
+  ],
+  "rig": {
+    "equipes_por_rig": 3,
+    "equipes_total": 6,
+    "erro": null,
+    "ociosidade_min": 15,
+    "rigs": [
+      {
+        "equipes": [],
+        "modo": "acme",
+        "nome": "comando",
+        "pods": [
+          {
+            "cadeiras": [
+              {
+                "assentos": [],
+                "descricao": "",
+                "escreve": false,
+                "licoes": 0,
+                "mcps": null,
+                "nome": "orquestradora",
+                "padrao": false,
+                "papel": "orquestradora",
+                "tem_skills": false,
+                "teste": null
+              }
+            ],
+            "nome": "principal"
+          }
+        ]
+      },
+      {
+        "equipes": [
+          {
+            "aguardando": false,
+            "chegou": 1794495000000,
+            "numero": 1,
+            "pedido": 1,
+            "titulo": "Barragem de outliers"
+          },
+          {
+            "aguardando": false,
+            "chegou": 1794495060000,
+            "numero": 2,
+            "pedido": 3,
+            "titulo": "Repontar tabela"
+          },
+          {
+            "aguardando": false,
+            "chegou": 1794495120000,
+            "numero": 3,
+            "pedido": 5,
+            "titulo": "Frescor da tabela"
+          },
+          {
+            "aguardando": true,
+            "chegou": 1794495180000,
+            "motivo": "rig",
+            "numero": null,
+            "pedido": 7,
+            "titulo": "Notebook despesa"
+          }
+        ],
+        "modo": "acme",
+        "nome": "dados",
+        "pods": [
+          {
+            "cadeiras": [
+              {
+                "assentos": [
+                  {
+                    "aguardando": [],
+                    "card_em_maos": 2,
+                    "desde": 1794495000000,
+                    "em_maos_desde": null,
+                    "equipe": 1,
+                    "fila": [],
+                    "numero": 1,
+                    "ociosa_desde": null,
+                    "pedido": 1,
+                    "pessoal": false,
+                    "reprovados": [],
+                    "sid": "s-dn1",
+                    "status": "encerrada"
+                  },
+                  {
+                    "aguardando": [],
+                    "card_em_maos": null,
+                    "desde": null,
+                    "em_maos_desde": null,
+                    "equipe": 3,
+                    "fila": [
+                      4
+                    ],
+                    "numero": 2,
+                    "ociosa_desde": null,
+                    "pedido": null,
+                    "pessoal": false,
+                    "reprovados": [],
+                    "sid": null,
+                    "status": "vazia"
+                  },
+                  {
+                    "aguardando": [],
+                    "card_em_maos": null,
+                    "desde": null,
+                    "em_maos_desde": null,
+                    "equipe": 5,
+                    "fila": [
+                      6
+                    ],
+                    "numero": 3,
+                    "ociosa_desde": null,
+                    "pedido": null,
+                    "pessoal": false,
+                    "reprovados": [],
+                    "sid": null,
+                    "status": "vazia"
+                  }
+                ],
+                "descricao": "Escreve na plataforma de dados (notebooks, queries, sources, PR); líder do rig dados.",
+                "escreve": true,
+                "licoes": 0,
+                "mcps": [
+                  "taskdex",
+                  "dados-app"
+                ],
+                "nome": "dev-dados",
+                "padrao": true,
+                "papel": "trabalhador",
+                "tem_skills": false,
+                "teste": null
+              },
+              {
+                "assentos": [
+                  {
+                    "aguardando": [],
+                    "card_em_maos": null,
+                    "desde": null,
+                    "em_maos_desde": null,
+                    "equipe": 1,
+                    "fila": [],
+                    "numero": 1,
+                    "ociosa_desde": null,
+                    "pedido": null,
+                    "pessoal": false,
+                    "reprovados": [],
+                    "sid": null,
+                    "status": "vazia"
+                  },
+                  {
+                    "aguardando": [],
+                    "card_em_maos": null,
+                    "desde": null,
+                    "em_maos_desde": null,
+                    "equipe": 3,
+                    "fila": [],
+                    "numero": 2,
+                    "ociosa_desde": null,
+                    "pedido": null,
+                    "pessoal": false,
+                    "reprovados": [],
+                    "sid": null,
+                    "status": "vazia"
+                  },
+                  {
+                    "aguardando": [],
+                    "card_em_maos": null,
+                    "desde": null,
+                    "em_maos_desde": null,
+                    "equipe": 5,
+                    "fila": [],
+                    "numero": 3,
+                    "ociosa_desde": null,
+                    "pedido": null,
+                    "pessoal": false,
+                    "reprovados": [],
+                    "sid": null,
+                    "status": "vazia"
+                  }
+                ],
+                "descricao": "Lê e investiga a Dados; não altera nada.",
+                "escreve": false,
+                "licoes": 0,
+                "mcps": [
+                  "dados-app"
+                ],
+                "nome": "pesquisador-dados",
+                "padrao": false,
+                "papel": "trabalhador",
+                "tem_skills": false,
+                "teste": null
+              },
+              {
+                "assentos": [
+                  {
+                    "aguardando": [],
+                    "card_em_maos": null,
+                    "desde": null,
+                    "em_maos_desde": null,
+                    "equipe": 1,
+                    "fila": [],
+                    "numero": 1,
+                    "ociosa_desde": null,
+                    "pedido": null,
+                    "pessoal": false,
+                    "reprovados": [],
+                    "sid": null,
+                    "status": "vazia"
+                  },
+                  {
+                    "aguardando": [],
+                    "card_em_maos": null,
+                    "desde": null,
+                    "em_maos_desde": null,
+                    "equipe": 3,
+                    "fila": [],
+                    "numero": 2,
+                    "ociosa_desde": null,
+                    "pedido": null,
+                    "pessoal": false,
+                    "reprovados": [],
+                    "sid": null,
+                    "status": "vazia"
+                  },
+                  {
+                    "aguardando": [],
+                    "card_em_maos": null,
+                    "desde": null,
+                    "em_maos_desde": null,
+                    "equipe": 5,
+                    "fila": [],
+                    "numero": 3,
+                    "ociosa_desde": null,
+                    "pedido": null,
+                    "pessoal": false,
+                    "reprovados": [],
+                    "sid": null,
+                    "status": "vazia"
+                  }
+                ],
+                "descricao": "Lê a prova das entregas do rig dados e escreve o parecer.",
+                "escreve": false,
+                "licoes": 0,
+                "mcps": [
+                  "dados-app"
+                ],
+                "nome": "revisor-dados",
+                "padrao": false,
+                "papel": "revisor",
+                "tem_skills": false,
+                "teste": null
+              },
+              {
+                "assentos": [
+                  {
+                    "aguardando": [],
+                    "card_em_maos": null,
+                    "desde": null,
+                    "em_maos_desde": null,
+                    "equipe": 1,
+                    "fila": [],
+                    "numero": 1,
+                    "ociosa_desde": null,
+                    "pedido": null,
+                    "pessoal": false,
+                    "reprovados": [],
+                    "sid": null,
+                    "status": "vazia"
+                  },
+                  {
+                    "aguardando": [],
+                    "card_em_maos": null,
+                    "desde": null,
+                    "em_maos_desde": null,
+                    "equipe": 3,
+                    "fila": [],
+                    "numero": 2,
+                    "ociosa_desde": null,
+                    "pedido": null,
+                    "pessoal": false,
+                    "reprovados": [],
+                    "sid": null,
+                    "status": "vazia"
+                  },
+                  {
+                    "aguardando": [],
+                    "card_em_maos": null,
+                    "desde": null,
+                    "em_maos_desde": null,
+                    "equipe": 5,
+                    "fila": [],
+                    "numero": 3,
+                    "ociosa_desde": null,
+                    "pedido": null,
+                    "pessoal": false,
+                    "reprovados": [],
+                    "sid": null,
+                    "status": "vazia"
+                  }
+                ],
+                "descricao": "Testa o comportamento das entregas do rig dados em dev/sandbox; não escreve. Sem ambiente de teste ainda.",
+                "escreve": false,
+                "licoes": 0,
+                "mcps": [],
+                "nome": "qa-dados",
+                "padrao": false,
+                "papel": "qa",
+                "tem_skills": false,
+                "teste": "nenhum"
+              }
+            ],
+            "nome": "principal"
+          }
+        ]
+      },
+      {
+        "equipes": [
+          {
+            "aguardando": false,
+            "chegou": 1794495240000,
+            "numero": 1,
+            "pedido": 9,
+            "titulo": "Scheduled query falhando"
+          },
+          {
+            "aguardando": true,
+            "chegou": 1794495300000,
+            "erro": "worktree não preparado: a pasta já existe",
+            "motivo": "worktree",
+            "numero": null,
+            "pedido": 11,
+            "titulo": "Repo sem worktree"
+          }
+        ],
+        "modo": "acme",
+        "nome": "gcp",
+        "pods": [
+          {
+            "cadeiras": [
+              {
+                "assentos": [
+                  {
+                    "aguardando": [],
+                    "card_em_maos": null,
+                    "desde": null,
+                    "em_maos_desde": null,
+                    "equipe": 9,
+                    "fila": [
+                      10
+                    ],
+                    "numero": 1,
+                    "ociosa_desde": null,
+                    "pedido": null,
+                    "pessoal": false,
+                    "reprovados": [],
+                    "sid": null,
+                    "status": "vazia"
+                  }
+                ],
+                "descricao": "Escreve no GCP (Cloud Functions, BigQuery, scheduler, deploy, PR); líder do rig gcp.",
+                "escreve": true,
+                "licoes": 0,
+                "mcps": [
+                  "taskdex"
+                ],
+                "nome": "dev-gcp",
+                "padrao": false,
+                "papel": "trabalhador",
+                "tem_skills": false,
+                "teste": null
+              },
+              {
+                "assentos": [
+                  {
+                    "aguardando": [],
+                    "card_em_maos": null,
+                    "desde": null,
+                    "em_maos_desde": null,
+                    "equipe": 9,
+                    "fila": [],
+                    "numero": 1,
+                    "ociosa_desde": null,
+                    "pedido": null,
+                    "pessoal": false,
+                    "reprovados": [],
+                    "sid": null,
+                    "status": "vazia"
+                  }
+                ],
+                "descricao": "Lê e investiga o GCP (gcloud, bq); não altera nada.",
+                "escreve": false,
+                "licoes": 0,
+                "mcps": [],
+                "nome": "pesquisador-gcp",
+                "padrao": false,
+                "papel": "trabalhador",
+                "tem_skills": false,
+                "teste": null
+              },
+              {
+                "assentos": [
+                  {
+                    "aguardando": [],
+                    "card_em_maos": null,
+                    "desde": null,
+                    "em_maos_desde": null,
+                    "equipe": 9,
+                    "fila": [],
+                    "numero": 1,
+                    "ociosa_desde": null,
+                    "pedido": null,
+                    "pessoal": false,
+                    "reprovados": [],
+                    "sid": null,
+                    "status": "vazia"
+                  }
+                ],
+                "descricao": "Lê a prova das entregas do rig gcp e escreve o parecer.",
+                "escreve": false,
+                "licoes": 0,
+                "mcps": [],
+                "nome": "revisor-gcp",
+                "padrao": false,
+                "papel": "revisor",
+                "tem_skills": false,
+                "teste": null
+              },
+              {
+                "assentos": [
+                  {
+                    "aguardando": [],
+                    "card_em_maos": null,
+                    "desde": null,
+                    "em_maos_desde": null,
+                    "equipe": 9,
+                    "fila": [],
+                    "numero": 1,
+                    "ociosa_desde": null,
+                    "pedido": null,
+                    "pessoal": false,
+                    "reprovados": [],
+                    "sid": null,
+                    "status": "vazia"
+                  }
+                ],
+                "descricao": "Testa o comportamento das entregas do rig gcp em dev/sandbox; não escreve. Sem ambiente de teste ainda.",
+                "escreve": false,
+                "licoes": 0,
+                "mcps": [],
+                "nome": "qa-gcp",
+                "padrao": false,
+                "papel": "qa",
+                "tem_skills": false,
+                "teste": "nenhum"
+              }
+            ],
+            "nome": "principal"
+          }
+        ]
+      },
+      {
+        "equipes": [],
+        "modo": "acme",
+        "nome": "aws",
+        "pods": [
+          {
+            "cadeiras": [
+              {
+                "assentos": [
+                  {
+                    "aguardando": [],
+                    "card_em_maos": null,
+                    "desde": null,
+                    "em_maos_desde": null,
+                    "equipe": null,
+                    "fila": [],
+                    "numero": null,
+                    "ociosa_desde": null,
+                    "pedido": null,
+                    "pessoal": false,
+                    "reprovados": [],
+                    "sid": null,
+                    "status": "vazia"
+                  }
+                ],
+                "descricao": "Escreve na AWS (Lambda, Glue, Step Functions, S3, deploy, PR); líder do rig aws.",
+                "escreve": true,
+                "licoes": 0,
+                "mcps": [
+                  "taskdex"
+                ],
+                "nome": "dev-aws",
+                "padrao": false,
+                "papel": "trabalhador",
+                "tem_skills": false,
+                "teste": null
+              },
+              {
+                "assentos": [
+                  {
+                    "aguardando": [],
+                    "card_em_maos": null,
+                    "desde": null,
+                    "em_maos_desde": null,
+                    "equipe": null,
+                    "fila": [],
+                    "numero": null,
+                    "ociosa_desde": null,
+                    "pedido": null,
+                    "pessoal": false,
+                    "reprovados": [],
+                    "sid": null,
+                    "status": "vazia"
+                  }
+                ],
+                "descricao": "Lê e investiga a AWS (aws cli); não altera nada.",
+                "escreve": false,
+                "licoes": 0,
+                "mcps": [],
+                "nome": "pesquisador-aws",
+                "padrao": false,
+                "papel": "trabalhador",
+                "tem_skills": false,
+                "teste": null
+              },
+              {
+                "assentos": [
+                  {
+                    "aguardando": [],
+                    "card_em_maos": null,
+                    "desde": null,
+                    "em_maos_desde": null,
+                    "equipe": null,
+                    "fila": [],
+                    "numero": null,
+                    "ociosa_desde": null,
+                    "pedido": null,
+                    "pessoal": false,
+                    "reprovados": [],
+                    "sid": null,
+                    "status": "vazia"
+                  }
+                ],
+                "descricao": "Lê a prova das entregas do rig aws e escreve o parecer.",
+                "escreve": false,
+                "licoes": 0,
+                "mcps": [],
+                "nome": "revisor-aws",
+                "padrao": false,
+                "papel": "revisor",
+                "tem_skills": false,
+                "teste": null
+              },
+              {
+                "assentos": [
+                  {
+                    "aguardando": [],
+                    "card_em_maos": null,
+                    "desde": null,
+                    "em_maos_desde": null,
+                    "equipe": null,
+                    "fila": [],
+                    "numero": null,
+                    "ociosa_desde": null,
+                    "pedido": null,
+                    "pessoal": false,
+                    "reprovados": [],
+                    "sid": null,
+                    "status": "vazia"
+                  }
+                ],
+                "descricao": "Testa o comportamento das entregas do rig aws em dev/sandbox; não escreve. Sem ambiente de teste ainda.",
+                "escreve": false,
+                "licoes": 0,
+                "mcps": [],
+                "nome": "qa-aws",
+                "padrao": false,
+                "papel": "qa",
+                "tem_skills": false,
+                "teste": "nenhum"
+              }
+            ],
+            "nome": "principal"
+          }
+        ]
+      },
+      {
+        "equipes": [],
+        "modo": "pessoal",
+        "nome": "pessoal",
+        "pods": [
+          {
+            "cadeiras": [
+              {
+                "assentos": [
+                  {
+                    "aguardando": [],
+                    "card_em_maos": null,
+                    "desde": null,
+                    "em_maos_desde": null,
+                    "equipe": null,
+                    "fila": [],
+                    "numero": null,
+                    "ociosa_desde": null,
+                    "pedido": null,
+                    "pessoal": true,
+                    "reprovados": [],
+                    "sid": null,
+                    "status": "vazia"
+                  }
+                ],
+                "descricao": "Faz os pedidos pessoais do Patrick; líder do rig pessoal.",
+                "escreve": true,
+                "licoes": 0,
+                "mcps": null,
+                "nome": "dev-pessoal",
+                "padrao": true,
+                "papel": "trabalhador",
+                "tem_skills": false,
+                "teste": null
+              },
+              {
+                "assentos": [
+                  {
+                    "aguardando": [],
+                    "card_em_maos": null,
+                    "desde": null,
+                    "em_maos_desde": null,
+                    "equipe": null,
+                    "fila": [],
+                    "numero": null,
+                    "ociosa_desde": null,
+                    "pedido": null,
+                    "pessoal": true,
+                    "reprovados": [],
+                    "sid": null,
+                    "status": "vazia"
+                  }
+                ],
+                "descricao": "Lê e investiga para os pedidos pessoais; não altera nada.",
+                "escreve": false,
+                "licoes": 0,
+                "mcps": null,
+                "nome": "pesquisador-pessoal",
+                "padrao": false,
+                "papel": "trabalhador",
+                "tem_skills": false,
+                "teste": null
+              },
+              {
+                "assentos": [
+                  {
+                    "aguardando": [],
+                    "card_em_maos": null,
+                    "desde": null,
+                    "em_maos_desde": null,
+                    "equipe": null,
+                    "fila": [],
+                    "numero": null,
+                    "ociosa_desde": null,
+                    "pedido": null,
+                    "pessoal": true,
+                    "reprovados": [],
+                    "sid": null,
+                    "status": "vazia"
+                  }
+                ],
+                "descricao": "Lê a prova das entregas pessoais e escreve o parecer.",
+                "escreve": false,
+                "licoes": 0,
+                "mcps": null,
+                "nome": "revisor-pessoal",
+                "padrao": false,
+                "papel": "revisor",
+                "tem_skills": false,
+                "teste": null
+              },
+              {
+                "assentos": [
+                  {
+                    "aguardando": [],
+                    "card_em_maos": null,
+                    "desde": null,
+                    "em_maos_desde": null,
+                    "equipe": null,
+                    "fila": [],
+                    "numero": null,
+                    "ociosa_desde": null,
+                    "pedido": null,
+                    "pessoal": true,
+                    "reprovados": [],
+                    "sid": null,
+                    "status": "vazia"
+                  }
+                ],
+                "descricao": "Testa o comportamento das entregas pessoais no worktree da equipe; não escreve.",
+                "escreve": false,
+                "licoes": 0,
+                "mcps": null,
+                "nome": "qa-pessoal",
+                "padrao": false,
+                "papel": "qa",
+                "tem_skills": false,
+                "teste": "local, no worktree da equipe"
+              }
+            ],
+            "nome": "principal"
+          }
+        ]
+      }
+    ]
+  }
+}

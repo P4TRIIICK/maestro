@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.patrick.revisa-orquestradora</string>
+	<!-- Modelo: o instalar.sh troca __DIR__ pela pasta da rotina e __HOME__ pela home. -->
+	<key>ProgramArguments</key>
+	<array>
+		<string>/bin/zsh</string>
+		<string>__DIR__/revisa-orquestradora.sh</string>
+	</array>
+	<key>WorkingDirectory</key>
+	<string>__DIR__</string>
+	<!-- Toda hora no minuto 15 (hora de Lisboa); o script só chama o agente às 10h, 15h e 20h de Brasília. -->
+	<key>StartCalendarInterval</key>
+	<dict>
+		<key>Minute</key>
+		<integer>15</integer>
+	</dict>
+	<key>StandardErrorPath</key>
+	<string>__HOME__/Library/Logs/revisa-orquestradora.err</string>
+</dict>
+</plist>

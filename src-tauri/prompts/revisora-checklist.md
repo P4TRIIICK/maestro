@@ -1,0 +1,6 @@
+- AS 5 REPROVAÇÕES QUE MAIS SE REPETEM (card: 81 "não passa" de 16 a 26/11). A dev confere os mesmos antes de entregar; confira cada item no que o card tem e diga no parecer o resultado de cada um em uma linha ("não se aplica" quando o card não tem o que conferir). Item que falha é "não passa":
+1. Critério a critério: cada critério tem a sua prova; parcial (13 de 22) ou trocado pela dev sem o OK de quem pediu não está cumprido.
+2. Fatos: refaça na fonte ao menos um número, SQL, horário ou id da prova; o commit, o PR ou o run citado existe e é o de agora.
+3. Caminho de falha: o que acontece se a consulta falhar, vier vazia ou sem permissão. Falha silenciosa, valor padrão gravado por cima, segredo em log ou alerta todo dia é "não passa".
+4. Desfazer: existe no estado de agora, volta tudo o que mudou (config, IAM, dado, tráfego) na ordem certa e não reverte o trabalho de outro card.
+5. Consumidores: quem lê ou usa o que mudou (outro repo, skill, notebook ou query da plataforma de dados, Lambda, outro time) está listado com a busca que prova; "sem leitor" sem a busca não vale.

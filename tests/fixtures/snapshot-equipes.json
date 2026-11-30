@@ -1,0 +1,88 @@
+{
+  "agora": 1794495600000,
+  "rig": {
+    "erro": null, "ociosidade_min": 15, "equipes_por_rig": 3, "equipes_total": 6,
+    "rigs": [
+      { "nome": "comando", "modo": "acme", "pods": [{ "nome": "principal", "cadeiras": [
+        { "nome": "orquestradora", "papel": "orquestradora", "descricao": "", "mcps": null, "tem_skills": true, "teste": null, "padrao": false, "licoes": 4, "assentos": [] } ] }] },
+
+      { "nome": "dados", "modo": "acme",
+        "equipes": [{"numero": 1, "pedido": 340, "titulo": "Barragem de outliers antes da daily_fat", "aguardando": false, "chegou": 1794489900000}, {"numero": 2, "pedido": 344, "titulo": "Repontar job-de-carga para uma base Dados", "aguardando": false, "chegou": 1794493200000}, {"numero": 3, "pedido": 347, "titulo": "Frescor do competitor_strata_claude", "aguardando": false, "chegou": 1794495120000}, {"numero": null, "pedido": 351, "titulo": "Notebook de despesas no Hub de KPIs", "aguardando": true, "chegou": 1794495420000, "motivo": "rig"}],
+        "pods": [{ "nome": "principal", "cadeiras": [
+          { "nome": "dev-dados", "papel": "trabalhador", "escreve": true, "padrao": true, "descricao": "Escreve na Dados", "mcps": ["taskdex","dados-app"], "tem_skills": true, "teste": null, "licoes": 7, "assentos": [
+            { "pessoal": false, "sid": "s-dn1", "status": "trabalhando", "card_em_maos": 348, "pedido": 340, "fila": [349], "reprovados": [], "desde": 1794489900000, "em_maos_desde": 1794494280000, "ociosa_desde": null, "aguardando": [],
+              "equipe": 340, "numero": 1 },
+            { "pessoal": false, "sid": "s-dn2", "status": "aguardando_voce", "card_em_maos": 353, "pedido": 344, "fila": [354], "reprovados": [], "desde": 1794493200000, "em_maos_desde": 1794495540000, "ociosa_desde": null, "aguardando": [ { "card": 354, "aguarda": 353 } ],
+              "equipe": 344, "numero": 2 },
+            { "pessoal": false, "sid": "s-dn3", "status": "trabalhando", "card_em_maos": 355, "pedido": 347, "fila": [], "reprovados": [], "desde": 1794495120000, "em_maos_desde": 1794495120000, "ociosa_desde": null, "aguardando": [],
+              "equipe": 347, "numero": 3 } ] },
+          { "nome": "pesquisador-dados", "papel": "trabalhador", "descricao": "Lê e investiga a Dados", "mcps": ["dados-app"], "tem_skills": true, "teste": null, "padrao": false, "licoes": 3, "assentos": [
+            { "pessoal": false, "sid": "s-pn1", "status": "ociosa", "card_em_maos": null, "pedido": 340, "fila": [], "reprovados": [], "desde": 1794489900000, "em_maos_desde": null, "ociosa_desde": 1794495360000, "aguardando": [],
+              "equipe": 340, "numero": 1 },
+            { "pessoal": false, "sid": "s-pn2", "status": "trabalhando", "card_em_maos": 352, "pedido": 344, "fila": [], "reprovados": [], "desde": 1794493200000, "em_maos_desde": 1794495060000, "ociosa_desde": null, "aguardando": [],
+              "equipe": 344, "numero": 2 },
+            { "pessoal": false, "sid": null, "status": "vazia", "card_em_maos": null, "pedido": 347, "fila": [], "reprovados": [], "desde": null, "aguardando": [],
+              "equipe": 347, "numero": 3 } ] },
+          { "nome": "revisor-dados", "papel": "revisor", "descricao": "Parecer das entregas do rig dados", "mcps": ["dados-app"], "tem_skills": true, "teste": null, "padrao": false, "licoes": 5, "assentos": [
+            { "pessoal": false, "sid": "s-rn1", "status": "trabalhando", "card_em_maos": 346, "pedido": 340, "fila": [], "reprovados": [], "desde": 1794490500000, "em_maos_desde": 1794495240000, "ociosa_desde": null, "aguardando": [],
+              "equipe": 340, "numero": 1 },
+            { "pessoal": false, "sid": null, "status": "vazia", "card_em_maos": null, "pedido": 344, "fila": [], "reprovados": [], "desde": null, "aguardando": [],
+              "equipe": 344, "numero": 2 },
+            { "pessoal": false, "sid": null, "status": "vazia", "card_em_maos": null, "pedido": 347, "fila": [], "reprovados": [], "desde": null, "aguardando": [],
+              "equipe": 347, "numero": 3 } ] } ] }] },
+
+      { "nome": "gcp", "modo": "acme", "equipes": [{"numero": 1, "pedido": 342, "titulo": "Consulta agendada atualiza_ofertas falhando", "aguardando": false, "chegou": 1794492000000}],
+        "pods": [{ "nome": "principal", "cadeiras": [
+          { "nome": "dev-gcp", "papel": "trabalhador", "escreve": true, "padrao": false, "descricao": "Escreve no GCP", "mcps": ["taskdex"], "tem_skills": true, "teste": null, "licoes": 2, "assentos": [
+            { "pessoal": false, "sid": "s-dg1", "status": "ociosa", "card_em_maos": null, "pedido": 342, "fila": [], "reprovados": [], "desde": 1794492000000, "ociosa_desde": 1794494940000, "aguardando": [],
+              "equipe": 342, "numero": 1 } ] },
+          { "nome": "pesquisador-gcp", "papel": "trabalhador", "descricao": "Lê e investiga o GCP", "mcps": [], "tem_skills": true, "teste": null, "padrao": false, "licoes": 1, "assentos": [
+            { "pessoal": false, "sid": "s-pg1", "status": "encerrada", "card_em_maos": null, "pedido": 342, "fila": [], "reprovados": [], "desde": 1794492000000, "aguardando": [],
+              "equipe": 342, "numero": 1 } ] },
+          { "nome": "revisor-gcp", "papel": "revisor", "descricao": "Parecer das entregas do rig gcp", "mcps": [], "tem_skills": true, "teste": null, "padrao": false, "licoes": 2, "assentos": [
+            { "pessoal": false, "sid": "s-rg1", "status": "trabalhando", "card_em_maos": 350, "pedido": 342, "fila": [], "reprovados": [], "desde": 1794494700000, "em_maos_desde": 1794495420000, "aguardando": [],
+              "equipe": 342, "numero": 1 } ] } ] }] },
+
+      { "nome": "aws", "modo": "acme", "equipes": [],
+        "pods": [{ "nome": "principal", "cadeiras": [
+          { "nome": "dev-aws", "papel": "trabalhador", "escreve": true, "padrao": false, "descricao": "Escreve na AWS", "mcps": ["taskdex"], "tem_skills": true, "teste": null, "licoes": 0, "assentos": [{ "pessoal": false, "equipe": null, "numero": null, "sid": null, "status": "vazia", "card_em_maos": null, "pedido": null, "fila": [], "reprovados": [], "desde": null, "em_maos_desde": null, "ociosa_desde": null, "aguardando": [] }] },
+          { "nome": "pesquisador-aws", "papel": "trabalhador", "descricao": "Lê e investiga a AWS", "mcps": [], "tem_skills": true, "teste": null, "padrao": false, "licoes": 0, "assentos": [{ "pessoal": false, "equipe": null, "numero": null, "sid": null, "status": "vazia", "card_em_maos": null, "pedido": null, "fila": [], "reprovados": [], "desde": null, "em_maos_desde": null, "ociosa_desde": null, "aguardando": [] }] },
+          { "nome": "revisor-aws", "papel": "revisor", "descricao": "Parecer das entregas do rig aws", "mcps": [], "tem_skills": true, "teste": null, "padrao": false, "licoes": 0, "assentos": [{ "pessoal": false, "equipe": null, "numero": null, "sid": null, "status": "vazia", "card_em_maos": null, "pedido": null, "fila": [], "reprovados": [], "desde": null, "em_maos_desde": null, "ociosa_desde": null, "aguardando": [] }] } ] }] },
+
+      { "nome": "pessoal", "modo": "pessoal", "equipes": [{"numero": 1, "pedido": 345, "titulo": "Roteiro da fase 2 do jogo Roblox", "aguardando": false, "chegou": 1794493800000}],
+        "pods": [{ "nome": "principal", "cadeiras": [
+          { "nome": "dev-pessoal", "papel": "trabalhador", "escreve": true, "padrao": true, "descricao": "Pedidos pessoais", "mcps": null, "tem_skills": true, "teste": null, "licoes": 1, "assentos": [
+            { "pessoal": true, "sid": "s-dp1", "status": "trabalhando", "card_em_maos": 356, "pedido": 345, "fila": [], "reprovados": [], "desde": 1794493800000, "em_maos_desde": 1794494760000, "aguardando": [],
+              "equipe": 345, "numero": 1 } ] },
+          { "nome": "pesquisador-pessoal", "papel": "trabalhador", "descricao": "Investiga para os pedidos pessoais", "mcps": null, "tem_skills": true, "teste": null, "padrao": false, "licoes": 0, "assentos": [
+            { "pessoal": true, "sid": null, "status": "vazia", "card_em_maos": null, "pedido": 345, "fila": [], "reprovados": [], "aguardando": [],
+              "equipe": 345, "numero": 1 } ] },
+          { "nome": "revisor-pessoal", "papel": "revisor", "descricao": "Parecer das entregas pessoais", "mcps": null, "tem_skills": true, "teste": null, "padrao": false, "licoes": 0, "assentos": [
+            { "pessoal": true, "sid": null, "status": "vazia", "card_em_maos": null, "pedido": 345, "fila": [], "reprovados": [], "aguardando": [],
+              "equipe": 345, "numero": 1 } ] } ] }] }
+    ]
+  },
+  "cards": [
+    { "id": 340, "tipo": "pedido", "pai_id": null, "title": "Barragem de outliers antes da daily_fat", "status": "fazendo", "pessoal": 0 },
+    { "id": 342, "tipo": "pedido", "pai_id": null, "title": "Consulta agendada atualiza_ofertas falhando", "status": "fazendo", "pessoal": 0 },
+    { "id": 344, "tipo": "pedido", "pai_id": null, "title": "Repontar job-de-carga para uma base Dados", "status": "fazendo", "pessoal": 0 },
+    { "id": 345, "tipo": "pedido", "pai_id": null, "title": "Roteiro da fase 2 do jogo Roblox", "status": "fazendo", "pessoal": 1 },
+    { "id": 347, "tipo": "pedido", "pai_id": null, "title": "Frescor do competitor_strata_claude", "status": "fazendo", "pessoal": 0 },
+    { "id": 351, "tipo": "pedido", "pai_id": null, "title": "Notebook de despesas no Hub de KPIs", "status": "aberto", "pessoal": 0 },
+    { "id": 346, "tipo": "card", "pai_id": 340, "title": "Filtrar block_reason c1/c2/c3 na contagem", "status": "revisao", "cadeira": "dev-dados", "pessoal": 0 },
+    { "id": 348, "tipo": "card", "pai_id": 340, "title": "Camada de barragem no notebook 6Dxv", "status": "fazendo", "cadeira": "dev-dados", "pessoal": 0 },
+    { "id": 349, "tipo": "card", "pai_id": 340, "title": "Teste de regressão da daily_fat", "status": "aberto", "cadeira": "dev-dados", "pessoal": 0 },
+    { "id": 350, "tipo": "card", "pai_id": 342, "title": "Tolerar prefixo S3 vazio na query Omni", "status": "revisao", "cadeira": "dev-gcp", "pessoal": 0 },
+    { "id": 352, "tipo": "card", "pai_id": 344, "title": "Mapear consumidores do bucket antigo", "status": "fazendo", "cadeira": "pesquisador-dados", "pessoal": 0 },
+    { "id": 353, "tipo": "card", "pai_id": 344, "title": "Repontar CF para o bucket 835", "status": "fazendo", "cadeira": "dev-dados", "pessoal": 0 },
+    { "id": 354, "tipo": "card", "pai_id": 344, "title": "Ligar o notebook-l3YS no scheduler", "status": "aberto", "cadeira": "dev-dados", "depende_de": 353, "pessoal": 0 },
+    { "id": 355, "tipo": "card", "pai_id": 347, "title": "Alerta de frescor na rotina das 9h", "status": "fazendo", "cadeira": "dev-dados", "pessoal": 0 },
+    { "id": 356, "tipo": "card", "pai_id": 345, "title": "Esboço do mapa da fase 2", "status": "fazendo", "cadeira": "dev-pessoal", "pessoal": 1 }
+  ],
+  "events": [
+    { "id": 9013, "ts": 1794495540000, "kind": "lote", "task_id": "orquestradora", "sid": null, "text": "card #353 entregue à cadeira dev-dados" },
+    { "id": 9012, "ts": 1794495120000, "kind": "lote", "task_id": "orquestradora", "sid": null, "text": "card #355 entregue à cadeira dev-dados (equipe 3)" }
+  ],
+  "lote_atual": null,
+  "para_aprovacao": []
+}

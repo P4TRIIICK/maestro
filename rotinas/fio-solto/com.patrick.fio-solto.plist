@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.patrick.fio-solto</string>
+	<!-- Modelo: o instalar.sh troca __DIR__ pela pasta da rotina e __HOME__ pela home. -->
+	<key>ProgramArguments</key>
+	<array>
+		<string>/bin/zsh</string>
+		<string>__DIR__/fio-solto.sh</string>
+	</array>
+	<key>WorkingDirectory</key>
+	<string>__DIR__</string>
+	<!-- Toda hora no minuto 5 (hora de Lisboa); o script só age das 8h às 22h de Brasília. -->
+	<key>StartCalendarInterval</key>
+	<dict>
+		<key>Minute</key>
+		<integer>5</integer>
+	</dict>
+	<key>StandardErrorPath</key>
+	<string>__HOME__/Library/Logs/fio-solto.err</string>
+</dict>
+</plist>

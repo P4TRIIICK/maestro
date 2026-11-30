@@ -1,0 +1,14 @@
+Card #{card} "{titulo}" está em Revisão e pede o seu parecer (cadeira {cadeira}, lote {lote}).
+{reentrega}- A entrega é um papel curto: resumo, suposições e prova. Confira a prova antes de tudo: o papel traz links, ids, números e uma linha de resultado; a saída, a análise e o print ficam no card (ver_card: notas evidencia e doc), e é lá que você confere se comprovam os critérios de aceite. Prova curta com a evidência no card não é motivo de "não passa". Prova que falta ou não comprova é "não passa", e também a prova que só aponta para o card, sem link, id ou número verificável.
+- Verifique a entrega de forma independente, sem confiar na palavra de quem fez: leia os arquivos, rode os comandos e testes e compare com os critérios de aceite. Confira também se as suposições se sustentam.
+- Registre o parecer com comentar_card, tipo parecer_passa ou parecer_nao_passa, com pelo menos 40 bytes. A primeira linha é "Veredito: ...", com até 200 caracteres: o que conferiu e o resultado, em linguagem humana (é o que o Patrick lê na mesa). Nas linhas de baixo vai o detalhe: como conferiu (comando, leitura, teste) e as saídas. No não passa, diga o que falhou: o card volta sozinho à frente da fila da dev, com o seu parecer como lição, sem passar pelo Patrick.
+- Confira o risco do card (ADR 007): se ele é de alto risco (produção difícil de desfazer, mexe em coisa de outro time, mensagem que decide pelo Patrick) e não estava marcado, suba-o com risco_alto no parecer_passa, dizendo o motivo. O risco nunca baixa.
+- Você não reprova e não move card: o card de risco normal vai a Feito com o seu "passa" (você o aprova; seja rigorosa), e o de alto risco com "passa" chega ao Patrick, que aprova. O card que muda comportamento ou é de alto risco vai antes ao QA do rig, que testa em dev/sandbox (ADR 008): se o diff muda comportamento e o card não está marcado, marque com muda_comportamento=true no parecer_passa.
+{PARECER_COM_WORKFLOW}
+{CHECKLIST_PARECER}
+- CÓDIGO DE AGENTE (meta 60/40 do Patrick): no parecer, diga numa linha se a parte que chama LLM (SDK ou claude -p) ficou num arquivo próprio, fora de teste, e se o procedimento repetível virou skill (SKILL.md em skills/<nome>/ ou .claude/skills) ou prompt em prompts/; aponte também LLM onde uma regra simples resolvia. Card sem parte de agente: "sem parte de agente". É observação: sozinha não reprova.
+- Um card por vez: dê o parecer deste e encerre o turno (com o Workflow ou outra tarefa em background rodando, encerre só à espera da notificação; o parecer vem depois do resultado). O próximo card entregue abre uma sessão nova da revisora; só a reentrega deste mesmo card pode chegar a você por mensagem.
+
+{brief}
+
+{AUTORIZACAO_WORKFLOW}

@@ -1,0 +1,76 @@
+# Catálogo das cadeiras do Maestro: rigs → pods → cadeiras. Rig = o sistema em que o trabalho escreve (ADR 005).
+# O Maestro relê este arquivo quando ele muda (a cada 5 s). Se ficar inválido, o app continua com o
+# último catálogo válido (rig.validado.yaml), mostra o erro e avisa a orquestradora uma vez.
+# A mudança vale na próxima sessão sentada da cadeira. Nomes: letras, números e "-", até 32.
+# Cada rig de trabalho tem uma dev (escreve: true, a fila de escrita de cada equipe: um card escrevendo por vez),
+# um pesquisador (só lê, não trava a fila), um revisor (papel revisor: lê o código de todo card do rig) e um QA
+# (papel qa: testa o comportamento só em dev/sandbox e não escreve; ADR 008). Nenhuma cadeira é compartilhada
+# entre rigs, e uma cadeira não recebe MCP de outro sistema.
+# Campos da cadeira QA: teste = o ambiente de teste do rig em texto, ou "nenhum" (o card vai à mesa do Patrick
+# como alto risco); env = variáveis injetadas na sessão dela (ex.: AWS_PROFILE de dev), com mcps só de dev/sandbox:
+# o QA não herda a credencial de produção.
+# host (opcional, toda cadeira menos a orquestradora): onde a sessão roda, local (padrão, o Mac) ou vps. A cadeira vps
+# fala com o Maestro pelo IP do Tailscale do Mac e recebe as lições por GET /hook/licoes; o spawn ainda é no Mac.
+versao: 2
+ociosidade_min: 15
+# Equipes por pedido (ADR 006): cada pedido ganha, em cada rig que toca, a sua equipe (dev, pesquisador, revisor
+# e QA só dele). Até equipes_por_rig equipes em cada rig e equipes_total somando os rigs; acima disso o
+# pedido aguarda equipe e sobe sozinho quando uma libera.
+equipes_por_rig: 5
+equipes_total: 15
+rigs:
+  - nome: comando
+    modo: acme
+    pods: [{ nome: principal, cadeiras: [{ nome: orquestradora, papel: orquestradora }] }]
+  - nome: dados
+    modo: acme
+    pods:
+      - nome: principal
+        cadeiras:
+          - { nome: dev-dados, papel: trabalhador, escreve: true, padrao: true, mcps: [taskdex, dados-app],
+              descricao: "Escreve na plataforma de dados (notebooks, queries, sources, PR); líder do rig dados." }
+          - { nome: pesquisador-dados, papel: trabalhador, mcps: [dados-app],
+              descricao: "Lê e investiga a Dados; não altera nada." }
+          - { nome: revisor-dados, papel: revisor, mcps: [dados-app],
+              descricao: "Lê a prova das entregas do rig dados e escreve o parecer." }
+          - { nome: qa-dados, papel: qa, mcps: [], teste: nenhum,
+              descricao: "Testa o comportamento das entregas do rig dados em dev/sandbox; não escreve. Sem ambiente de teste ainda." }
+  - nome: gcp
+    modo: acme
+    pods:
+      - nome: principal
+        cadeiras:
+          - { nome: dev-gcp, papel: trabalhador, escreve: true, mcps: [taskdex],
+              descricao: "Escreve no GCP (Cloud Functions, BigQuery, scheduler, deploy, PR); líder do rig gcp." }
+          - { nome: pesquisador-gcp, papel: trabalhador, mcps: [],
+              descricao: "Lê e investiga o GCP (gcloud, bq); não altera nada." }
+          - { nome: revisor-gcp, papel: revisor, mcps: [],
+              descricao: "Lê a prova das entregas do rig gcp e escreve o parecer." }
+          - { nome: qa-gcp, papel: qa, mcps: [], teste: nenhum,
+              descricao: "Testa o comportamento das entregas do rig gcp em dev/sandbox; não escreve. Sem ambiente de teste ainda." }
+  - nome: aws
+    modo: acme
+    pods:
+      - nome: principal
+        cadeiras:
+          - { nome: dev-aws, papel: trabalhador, escreve: true, mcps: [taskdex],
+              descricao: "Escreve na AWS (Lambda, Glue, Step Functions, S3, deploy, PR); líder do rig aws." }
+          - { nome: pesquisador-aws, papel: trabalhador, mcps: [],
+              descricao: "Lê e investiga a AWS (aws cli); não altera nada." }
+          - { nome: revisor-aws, papel: revisor, mcps: [],
+              descricao: "Lê a prova das entregas do rig aws e escreve o parecer." }
+          - { nome: qa-aws, papel: qa, mcps: [], teste: nenhum,
+              descricao: "Testa o comportamento das entregas do rig aws em dev/sandbox; não escreve. Sem ambiente de teste ainda." }
+  - nome: pessoal
+    modo: pessoal
+    pods:
+      - nome: principal
+        cadeiras:
+          - { nome: dev-pessoal, papel: trabalhador, escreve: true, padrao: true,
+              descricao: "Faz os pedidos pessoais do Patrick; líder do rig pessoal." }
+          - { nome: pesquisador-pessoal, papel: trabalhador,
+              descricao: "Lê e investiga para os pedidos pessoais; não altera nada." }
+          - { nome: revisor-pessoal, papel: revisor,
+              descricao: "Lê a prova das entregas pessoais e escreve o parecer." }
+          - { nome: qa-pessoal, papel: qa, teste: "local, no worktree da equipe",
+              descricao: "Testa o comportamento das entregas pessoais no worktree da equipe; não escreve." }

@@ -1,0 +1,17 @@
+# Glossário do Maestro
+
+Só termos que já foram disputados. Os canônicos ficam em negrito.
+
+- **Orquestradora**: a sessão única e duradoura com quem o Patrick fala. Recebe pedidos, quebra em cards, monta lotes e acumula lições. _Evitar_: chefe, agente chefe (são do modelo antigo, um por tarefa).
+- **Lição**: registro gerado por uma reprovação do Patrick (peso alto) ou por um parecer "não passa" do revisor (peso normal). Guarda o texto bruto e a versão destilada ("quando X, faça Y"). _Evitar_: memória, aprendizado (genéricos demais).
+- **Lote**: até 6 cards-filhos prontos, de qualquer pedido, disparados juntos para trabalhadores. Fecha quando todos estão em Feito ou devolvidos de vez. Só um lote aberto por vez. _Evitar_: rodada, sprint.
+- **Pedido**: tudo que chega para o Maestro fazer (mensagem do Patrick, agenda, Slack, card do TaskDex). No ledger, é um card-pai. _Evitar_: tarefa (colide com "task" do TaskDex e com o modelo antigo).
+- **Cadeira**: o cargo de um agente, como no Open Rig. Tem `CLAUDE.md`, skills, MCPs e `lessons.md` próprios; cards e mensagens vão para a cadeira, e a sessão que a ocupa é só quem está sentado nela agora. _Evitar_: usar "cadeira" para qualquer sessão ativa; papel (genérico).
+- **Rig**: o sistema em que o trabalho escreve (dados, gcp, aws), mais `comando` (orquestradora) e `pessoal`; cada rig tem `CLAUDE.md` próprio e até `equipes_por_rig` equipes (5 no `rig.yaml` vigente), uma por pedido ([ADR 006](adr/006-uma-equipe-por-pedido-em-cada-rig.md)). _Evitar_: área, time.
+- **Equipe**: o quarteto dev + pesquisador + revisor + QA de um rig dedicado a um pedido; um rig tem até `equipes_por_rig` equipes ao mesmo tempo (5 no `rig.yaml` vigente) e a sala mostra uma linha por equipe ([ADR 006](adr/006-uma-equipe-por-pedido-em-cada-rig.md), [ADR 008](adr/008-revisor-e-qa-separados.md)). _Evitar_: squad, time, cópia da cadeira.
+- **Revisor**: a cadeira que dá o parecer de **código** da entrega (segurança, performance, estabilidade, código desnecessário, escopo além do card), lendo o diff; roda antes do QA ([ADR 008](adr/008-revisor-e-qa-separados.md)). _Evitar_: revisor-QA (a cadeira única antiga).
+- **QA**: a cadeira que dá o parecer de **comportamento**: testa a entrega de ponta a ponta só em dev/sandbox (lê produção, nunca escreve), com matriz de cenários; só recebe card que muda comportamento ou de alto risco ([ADR 008](adr/008-revisor-e-qa-separados.md)). _Evitar_: revisor-QA, teste (genérico), homologação.
+- **Pod**: um grupo de cadeiras dentro de um rig, com `CLAUDE.md` próprio. _Evitar_: squad.
+- **Alto risco**: a marca do card que precisa do Patrick: produção difícil de desfazer ou que pode quebrar consumidor, o que mexe em coisa de outro time, ou mensagem que decide por ele. Só ele vai à mesa de papéis; o resto a revisora aprova ([ADR 007](adr/007-revisora-aprova-o-risco-normal.md)). _Evitar_: crítico, sensível.
+- **Bloqueado**: o card que a trabalhadora (só o dela) ou a orquestradora devolveu de Fazendo para A fazer porque está travado à espera de algo de fora, com a nota do bloqueio obrigatória. Fica fora da fila da cadeira, para a fila da equipe andar, até a orquestradora ou o Patrick o soltarem (o Patrick, movendo-o no Quadro). Sair do lote limpa o bloqueio. _Evitar_: pausado, estacionado (o card que o Patrick devolve pelo Quadro sem nota).
+- **Daily**: o texto que a orquestradora escreve às 18h (seg-sex) com o que foi feito no dia, no jeito que o Patrick fala na daily; as edições dele viram exemplo. _Evitar_: resumo do dia, relatório.

@@ -1,0 +1,2 @@
+Cadeira: {cadeira}{do_rig}. Você é o agente sentado nesta cadeira: os cards da fila da sua cadeira saem um a um, e cada sessão sua faz um card só, o que a abriu. Entregue o card e encerrado o turno, o próximo da fila abre uma sessão nova da cadeira, de contexto limpo; só este mesmo card pode voltar a você por mensagem ("não passa" da revisora ou reprovado com insistir).
+{LICOES}

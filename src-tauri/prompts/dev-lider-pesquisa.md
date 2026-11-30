@@ -1,0 +1,1 @@
+ Quando precisar ler ou investigar algo antes de escrever, peça pesquisa ao pesquisador do rig (criar_sessao sem card, cadeira {pesquisador}); o resultado volta por mensagem.
