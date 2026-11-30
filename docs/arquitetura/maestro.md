@@ -1,5 +1,7 @@
 # Maestro: decisões de arquitetura (v1)
 
+> Nota: este documento descreve o design da primeira versão (29/10/2026). Partes dele foram substituídas ou não foram implementadas (por exemplo, o pareamento do celular por QR); a descrição atual está no README.
+
 Registro enxuto. O Patrick pediu em 2026-10-29 para montar o ecossistema inteiro já e
 corrigir em uso, pulando o restante do PDA. As decisões abaixo foram tomadas pelo agente
 com base no spec e nas pesquisas 01 e 03 e podem ser revistas.
@@ -50,10 +52,9 @@ com base no spec e nas pesquisas 01 e 03 e podem ser revistas.
   terminal da sessão selecionada, painel lateral de RAM/CPU (sysinfo), tokens por sessão
   (lidos do transcript `.jsonl` de cada sessão) e cota/trocas (`switcher current`).
 
-## Celular
+## Celular (design da primeira versão, não implementado no código atual)
 
-- O mesmo front-end é servido pelo servidor local. Pareamento por QR code com token de
-  uso único que vale 2 minutos; cada aparelho ganha seu token, revogável.
+- Previsto no design inicial: o mesmo front servido pelo servidor local, com pareamento por QR code e token por aparelho. No código atual não há geração de QR nem rota de pareamento: o token da UI é entregue só à janela do app.
 - Endereço: IP do Tailscale (instalado no Mac e no iPhone); rede local só se não houver Tailscale.
 
 ## Agenda

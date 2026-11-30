@@ -41,7 +41,7 @@ class Svg:
 def arquitetura():
     s = Svg(1120, 700, "Arquitetura do Maestro")
     s.text(560, 30, "Arquitetura do Maestro", 20, "bold")
-    s.node(20, 55, 250, 70, "Patrick", ["janela do app, ou celular", "(QR de uso único, Wi-Fi ou Tailscale)"], "#fef9c3", "#a16207")
+    s.node(20, 55, 250, 70, "Patrick", ["janela do app (Tauri)", "o token da UI só é entregue a ela"], "#fef9c3", "#a16207")
     s.box(310, 50, 520, 400, "#f1f5f9", "#0f172a", 14)
     s.text(570, 76, "Maestro.app (Tauri 2, um processo)", 15, "bold")
     s.node(330, 95, 230, 90, "Front React + TypeScript", ["Chat, Mapa, Mesa, Quadro,", "Rig, Daily, Agenda, Slack", "xterm.js por sessão"], "#e0f2fe", "#0369a1")

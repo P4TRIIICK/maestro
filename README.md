@@ -126,7 +126,7 @@ Requisitos (macOS):
 
 - Rust estável (a edição 2021; foi desenvolvido com rustc 1.99) e Node 24 com npm.
 - O Claude Code (`claude`) e o `switcher` no `PATH` do shell de login.
-- Opcional: Tailscale (acesso pelo celular e VPS), Python 3 para as rotinas e os testes dos hooks.
+- Opcional: Tailscale (cadeiras na VPS), Python 3 para as rotinas e os testes dos hooks.
 
 ```bash
 npm install
@@ -201,7 +201,7 @@ Estado medido na exportação: `cargo test` com 641 testes passando e 2 ignorado
 
 ## Segurança e limites
 
-- **Rede.** O servidor escuta em `127.0.0.1` e, quando existe, no IP do Tailscale (faixa 100.64.0.0/10) ou da LAN, com CORS permissivo. Quem alcança a porta precisa de token: a UI usa um `ui_token` gerado a cada boot e mantido só em memória; cada sessão tem uma chave própria; o celular entra por QR de uso único, válido por 2 minutos. O CSP do webview está nulo (`csp: null`); trate o app como ferramenta pessoal, não como serviço exposto.
+- **Rede.** O servidor escuta em `127.0.0.1` e, quando existe, no IP do Tailscale (faixa 100.64.0.0/10) ou da LAN, com CORS permissivo. Quem alcança a porta precisa de token: a UI usa um `ui_token` gerado a cada boot e mantido só em memória; esse token só é entregue à janela do app (`connection`, via Tauri), e no navegador o front mostra "Abra pelo app do Maestro" em vez de entrar; cada sessão tem uma chave própria. O CSP do webview está nulo (`csp: null`); trate o app como ferramenta pessoal, não como serviço exposto.
 - **Privilégios.** As sessões do Claude Code rodam com `--dangerously-skip-permissions`. O isolamento vem de outras camadas: hook `PreToolUse` que recusa `commit`, `checkout`, `merge`, `reset` e afins no clone principal (`trava_clone.py`), worktree por equipe, MCPs por cadeira e terminal de cadeira em somente leitura.
 - **Quem aprova.** Ninguém aprova o próprio trabalho: dev entrega, revisor (e QA) dão parecer, e só o dono aprova alto risco. A lição de uma reprovação é gravada pelo código, nunca por um agente.
 - **Segredos.** Token do Slack, chaves de MCP e token das rotinas ficam no Keychain. Só a janela do Mac (`is_desktop`) salva token ou altera MCPs. O app só abre URLs `https://`.
